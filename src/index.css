@@ -1,0 +1,32 @@
+:root {
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  color: #1a2333;
+  background:
+    radial-gradient(circle at 10% 0%, #ffe7c9 0%, transparent 40%),
+    radial-gradient(circle at 90% 20%, #d6f0ff 0%, transparent 45%),
+    #f7f8fc;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
